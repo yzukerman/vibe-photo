@@ -1,4 +1,5 @@
 # 🎨 Vibe Photo Theme - Distribution Package
+[Developed using GitHub CoPilot, Claude, and OpenAI Codex]
 
 ## Theme and companion plugin split (submission preparation)
 
